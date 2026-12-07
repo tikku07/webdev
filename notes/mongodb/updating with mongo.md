@@ -32,7 +32,7 @@ Notes on modifying existing documents in MongoDB collections using the MongoDB S
 ```javascript
 db.dogs.updateOne(
   { name: "Charlie" },
-  { \$set: { age: 4 } }
+  { $set: { age: 4 } }
 )
 ```
 * **Result:** Returns `{ acknowledged: true, matchedCount: 1, modifiedCount: 1 }`.
@@ -43,7 +43,7 @@ db.dogs.updateOne(
 db.dogs.updateOne(
   { name: "Charlie" },
   {
-    \$set: {
+    $set: {
       age: 5,
       breed: "Lab",
       color: "chocolate"
@@ -57,7 +57,7 @@ db.dogs.updateOne(
 // Finds all cat-friendly dogs and adds/sets isAvailable to false
 db.dogs.updateMany(
   { catFriendly: true },
-  { \$set: { isAvailable: false } }
+  { $set: { isAvailable: false } }
 )
 ```
 * **Result:** Returns `{ acknowledged: true, matchedCount: 2, modifiedCount: 2 }`.
@@ -67,7 +67,7 @@ db.dogs.updateMany(
 db.cats.updateOne(
   { age: 6 },
   {
-    \(set: { age: 7 },\)currentDate: { lastChanged: true }
+    (set: { age: 7 },\)currentDate: { lastChanged: true }
   }
 )
 ```
