@@ -42,7 +42,7 @@ Finds **all** documents matching the filter (using standard MongoDB operators li
 
 ```javascript
 // Delete all movies released in or after 1999 (e.g., 'The Iron Giant', 'Moonrise Kingdom')
-Movie.deleteMany({ year: { \$gte: 1999 } })
+Movie.deleteMany({ year: { $gte: 1999 } })
     .then(msg => console.log(msg));
 
 // Output:
