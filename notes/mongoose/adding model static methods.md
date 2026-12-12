@@ -54,10 +54,16 @@ Product.fireSale().then(res => console.log(res));
 
 ---
 ```
-The empty curly braces {} act as an empty filter object that matches every single document in the collection because it specifies no conditions. Passing {} as the first argument to updateMany() is required whenever you want to apply the update ({ onSale: true, price: 0 }) to all documents rather than filtering for specific ones.
-## Specific filter (updates only matching documents):
-this.updateMany({ category: 'Cycling' }, { onSale: true, price: 0 });
-```
+
+> [!NOTE]
+> The empty curly braces `{}` act as an empty filter object that matches every single document in the collection because it specifies no conditions. Passing `{}` as the first argument to `updateMany()` is required whenever you want to apply the update (`{ onSale: true, price: 0 }`) to all documents rather than filtering for specific ones.
+>
+> **Specific filter (updates only matching documents):**
+> ```javascript
+> this.updateMany({ category: 'Cycling' }, { onSale: true, price: 0 });
+> ```
+
+---
 
 ## Other Common Static Method Patterns
 
